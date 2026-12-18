@@ -15,6 +15,8 @@ defined('ABSPATH') || exit;
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="format-detection" content="telephone=no, address=no, email=no">
+    <link rel="icon" type="image/png" sizes="512x512" href="<?php echo esc_url(get_template_directory_uri() . '/assets/images/favicon.png'); ?>">
+    <link rel="apple-touch-icon" sizes="512x512" href="<?php echo esc_url(get_template_directory_uri() . '/assets/images/favicon.png'); ?>">
 
     <!-- SEO & SNS Meta Fallback -->
     <?php if (is_front_page() || is_home()) : ?>
